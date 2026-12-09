@@ -1,0 +1,9 @@
+{
+  "_help": "Edit this file (or run tools/publish-app-update.ps1) to publish an update. An empty apk shows 'Coming soon' on the download page. build must go up with every release; minBuild is the oldest build allowed to keep running (use it to force an update).",
+  "updated": "",
+  "apps": {
+    "customer": { "version": "", "build": 0, "minBuild": 0, "apk": "", "sizeBytes": 0, "sha256": "", "released": "", "minAndroid": "", "notes": [] },
+    "driver":   { "version": "", "build": 0, "minBuild": 0, "apk": "", "sizeBytes": 0, "sha256": "", "released": "", "minAndroid": "", "notes": [] },
+    "store":    { "version": "", "build": 0, "minBuild": 0, "apk": "", "sizeBytes": 0, "sha256": "", "released": "", "minAndroid": "", "notes": [] }
+  }
+}
