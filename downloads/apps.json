@@ -3,16 +3,16 @@
     "updated":  "2026-12-13",
     "apps":  {
                  "customer":  {
-                                  "version":  "",
-                                  "build":  0,
+                                  "version":  "1.0.0",
+                                  "build":  1,
                                   "minBuild":  0,
-                                  "apk":  "",
-                                  "sizeBytes":  0,
-                                  "sha256":  "",
-                                  "released":  "",
+                                  "apk":  "https://github.com/starpro5510/skraal-delights-legal/releases/download/customer-1.0/app-release.apk",
+                                  "sizeBytes":  129683070,
+                                  "sha256":  "f6bde074132afc83d52c9d588f4a35ec842d946373334066150fa158515d1450",
+                                  "released":  "2026-12-13",
                                   "minAndroid":  "",
                                   "notes":  [
-
+                                                "First release"
                                             ]
                               },
                  "driver":  {
