@@ -29,16 +29,16 @@
                                           ]
                             },
                  "store":  {
-                               "version":  "",
-                               "build":  0,
+                               "version":  "1.0.0",
+                               "build":  1,
                                "minBuild":  0,
-                               "apk":  "",
-                               "sizeBytes":  0,
-                               "sha256":  "",
-                               "released":  "",
+                               "apk":  "downloads/skraal-store-1.0.0.apk",
+                               "sizeBytes":  43551427,
+                               "sha256":  "59148970fd8284767f1e252bc2ba8502a0486897ab3f43434b9ce0ec057128f5",
+                               "released":  "2026-12-13",
                                "minAndroid":  "",
                                "notes":  [
-
+                                             "First release"
                                          ]
                            }
              }
