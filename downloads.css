@@ -57,3 +57,5 @@
  .dl-identity h2{font-size:24px}
  .dl-stores img{width:135px}
 }
+/* Store badges: both images share one size and shape (396x120, rounded). */
+.badges img,.dl-stores img{aspect-ratio:33/10;height:auto;object-fit:contain}
